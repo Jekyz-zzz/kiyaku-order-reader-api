@@ -49,9 +49,12 @@ class MenuKatalog(BaseModel):
 
 
 class ParseRequest(BaseModel):
-    text: str = Field(..., description="Teks pesanan yang ditempel kasir (maks. 1.000 karakter)",
-                      examples=["teh mau seblak ceker 2, krupuk oren 3rb pedes lv 2\nsama thai tea 1 es nya dikit"])
-    menu: Optional[list[MenuKatalog]] = Field(None, description="Daftar menu AKTIF dari database. Kosong = pakai katalog bawaan (untuk uji coba).")
+    text: str = Field(..., description="Teks pesanan yang ditempel kasir (maks. 1.000 karakter)")
+    menu: Optional[list[MenuKatalog]] = Field(None, description="Daftar menu AKTIF dari database. Tidak diisi = pakai katalog bawaan (untuk uji coba).")
+
+    # Contoh di Swagger sengaja tanpa "menu", supaya "Try it out" langsung memakai katalog bawaan
+    model_config = {"json_schema_extra": {"examples": [
+        {"text": "teh mau seblak ceker 2, krupuk oren 3rb pedes lv 2\nsama thai tea 1 es nya dikit"}]}}
 
 
 class Topping(BaseModel):
