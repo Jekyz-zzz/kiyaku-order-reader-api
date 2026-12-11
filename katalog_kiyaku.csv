@@ -1,0 +1,81 @@
+id,nama,jenis,kelompok,harga,satuan,varian,catatan
+M01,Seblak,MENU,Seblak,0,mangkuk,,Harga = jumlah topping yang dipilih
+A01,Extra Cabe,TAMBAHAN,Seblak,,kali,,Harga 1.000-2.000 diisi kasir
+T01,Mie Sakura Goreng,TOPPING,Seblak,3500,porsi,,
+T02,Mie Sakura Seblak,TOPPING,Seblak,3500,porsi,,Kata 'seblak' bagian dari nama topping
+T03,Mie Kocok Bandung,TOPPING,Seblak,5000,porsi,,Bentrok nama dengan menu Mie Kocok Bandung Aja (6.000)
+T04,Mie Telor,TOPPING,Seblak,1500,porsi,,Bentrok dengan 'telor' (Telur Ayam)
+T05,Kwetiaw,TOPPING,Seblak,1000,porsi,,
+T06,Mie Golosor,TOPPING,Seblak,1000,porsi,,
+T07,Sohun,TOPPING,Seblak,1500,porsi,,
+T08,Telur Ayam,TOPPING,Seblak,3000,butir,,
+T09,Telur Puyuh,TOPPING,Seblak,1500,porsi,,
+T10,Kerupuk Oren,TOPPING,Seblak,1000,porsi,,
+T11,Kerupuk Rafael Putih,TOPPING,Seblak,1000,porsi,,
+T12,Kerupuk Tangga,TOPPING,Seblak,1000,porsi,,
+T13,Kerupuk Kentang,TOPPING,Seblak,1000,porsi,,
+T14,Makroni Kuning,TOPPING,Seblak,1000,porsi,,
+T15,Makroni Coklat,TOPPING,Seblak,1000,porsi,,
+T16,Sukro,TOPPING,Seblak,1000,porsi,,
+T17,Sosis Dilamo,TOPPING,Seblak,2500,porsi,,Bentrok dengan Sosis Bakar
+T18,Chikuwa,TOPPING,Seblak,2000,porsi,,Bentrok dengan Chikuwa bakaran (5.000)
+T19,Dumpling Keju,TOPPING,Seblak,2500,porsi,,Bentrok dengan Dumpling Keju bakaran (10.000)
+T20,Dumpling Ayam,TOPPING,Seblak,2500,porsi,,Bentrok dengan Dumpling Ayam bakaran (10.000)
+T21,Fishroll,TOPPING,Seblak,2500,porsi,,Bentrok dengan Fishroll bakaran (5.000)
+T22,Ceker,TOPPING,Seblak,2000,buah,,
+T23,Tulang,TOPPING,Seblak,2000,buah,,
+T24,Kepala,TOPPING,Seblak,3000,buah,,
+T25,Jamur Salju,TOPPING,Seblak,3000,porsi,,
+T26,Jamur Enoki,TOPPING,Seblak,2000,porsi,,
+T27,Cuanki Bulat,TOPPING,Seblak,1000,porsi,,
+T28,Cuanki Lidah,TOPPING,Seblak,2000,3 pcs,,
+T29,Gurilem,TOPPING,Seblak,1000,5 pcs,,
+T30,Cuanki Tahu,TOPPING,Seblak,2500,2 pcs,,
+T31,Cipet,TOPPING,Seblak,2000,porsi,,
+T32,Bakso Urat Sedang,TOPPING,Seblak,3000,buah,,
+T33,Bakso Polos Home Made,TOPPING,Seblak,2000,buah,,
+T34,Bakso Iga,TOPPING,Seblak,7000,buah,,Bentrok dengan promo Bakso Iga
+T35,Bakso Cincang,TOPPING,Seblak,7000,buah,,Bentrok dengan promo Bakso Cincang
+T36,Basreng,TOPPING,Seblak,2500,porsi,,Bentrok dengan menu Basreng Goang/Ori
+T37,Baso Aci Jando,TOPPING,Seblak,1000,buah,,
+T38,Baso Aci Tulang Rangu,TOPPING,Seblak,1000,buah,,
+T39,Cirawang,TOPPING,Seblak,1000,porsi,,Bentrok dengan menu Cirawang Chili Oil
+P01,Bakso Cincang,MENU,Promo Bakso Home Made,7000,porsi,,
+P02,Bakso Iga,MENU,Promo Bakso Home Made,7000,porsi,,
+P03,Add Kikil Sapi,TAMBAHAN,Promo Bakso Home Made,3000,porsi,,
+D01,Matcha,MENU,Drink Premium,10000,cup,,
+D02,Thai Tea,MENU,Drink Premium,10000,cup,,
+D03,Red Velvet,MENU,Drink Premium,10000,cup,,
+D04,Cappucino,MENU,Drink Premium,10000,cup,,
+K01,Mie Ayam Kriting Reguler,MENU,Mie Ayam Kriting,10000,porsi,,
+K02,Mie Ayam Kriting Bakso Cincang,MENU,Mie Ayam Kriting,15000,porsi,,
+K03,Mie Ayam Kriting Bakso Iga,MENU,Mie Ayam Kriting,16000,porsi,,
+K04,Add Ceker/Tulang (Mie Ayam),TAMBAHAN,Mie Ayam Kriting,3000,buah,,
+B01,Mie Kocok Bandung Aja,MENU,Mie Kocok Bandung,6000,porsi,,
+B02,Mie Kocok Bandung Bakso Cincang,MENU,Mie Kocok Bandung,15000,porsi,,
+B03,Mie Kocok Bandung Bakso Iga,MENU,Mie Kocok Bandung,15000,porsi,,
+B04,Mie Kocok Bandung Bakso Halus,MENU,Mie Kocok Bandung,13000,porsi,,
+B05,Add Tulang/Ceker (Mie Kocok),TAMBAHAN,Mie Kocok Bandung,3000,buah,,
+H01,Udang Keju,MENU,Jajanan Hits,12000,porsi,12rb,Varian 12.000 atau 15.000
+H02,Udang Keju,MENU,Jajanan Hits,15000,porsi,15rb,Varian 12.000 atau 15.000
+H03,Dimsum Goreng Keju Mentai,MENU,Jajanan Hits,12000,porsi,12rb,Varian 12.000 atau 16.000
+H04,Dimsum Goreng Keju Mentai,MENU,Jajanan Hits,16000,porsi,16rb,Varian 12.000 atau 16.000
+H05,Wonton Chili Oil,MENU,Jajanan Hits,10000,porsi,hemat,
+H06,Wonton Chili Oil,MENU,Jajanan Hits,15000,porsi,wareug,
+H07,Basreng,MENU,Jajanan Hits,5000,porsi,goang porsi anak,
+H08,Basreng,MENU,Jajanan Hits,10000,porsi,goang porsi genZ,
+H09,Basreng,MENU,Jajanan Hits,5000,porsi,ori porsi anak,
+H10,Basreng,MENU,Jajanan Hits,10000,porsi,ori porsi genZ,
+H11,Cirawang Chili Oil,MENU,Jajanan Hits,10000,porsi,,Bentrok dengan topping Cirawang
+H12,Bakso Aci Jando dan Rangu,MENU,Jajanan Hits,10000,porsi,,
+H13,Tekwan Tenggiri Chili Oil,MENU,Jajanan Hits,10000,porsi,,
+S01,Sosis Bakar,MENU,Bakaran,5000,porsi,,
+S02,Bakso Bakar,MENU,Bakaran,10000,3 pcs,,
+S03,Dumpling Ayam Bakar,MENU,Bakaran,10000,porsi,,
+S04,Dumpling Keju Bakar,MENU,Bakaran,10000,porsi,,
+S05,Chikuwa Bakar,MENU,Bakaran,5000,porsi,,
+S06,Fishroll Bakar,MENU,Bakaran,5000,porsi,,
+S07,Bakaran Campuran,MENU,Bakaran,10000,3 rasa mix,,
+R01,Pop Ice,MENU,Drink Reguler,4000,cup,coklat;vanilla late;mango;avocado;yogurt strawberry;bubble gum;durian,Rasa = VARIAN
+R02,Nutrisari,MENU,Drink Reguler,4000,cup,jeruk peras;jeruk nipis;mangga gandaria,Rasa = VARIAN
+R03,Drink Beng Beng,MENU,Drink Reguler,6000,cup,,
